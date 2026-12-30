@@ -1,15 +1,14 @@
-k7e3kjw4NpvIblUhR2Nkyinf7FTg08h8KSdrtDlYseQasHahK7xJ2kuSKJM69HZel7nbv0OSeNfEHTdhAoXw09nAM3KMFWsieW4601o5unfjQnBiCadhSqJx3AgHnHZ7tOtyTCvB50toycKgpcQfGDLISJYyENwwsHSxW9SiEeODByK9XIJLPYSziyFYHZ7quyfHBsLLhBUwIAcrwZaKcufiaippVdidoAiL08V3yYv79GepKPLm7CC9BzPlyVRtMimWv+G3BAyGcakZg0iW50MWuol0uhSGte0vV1DhgBXmS8MmzJdOfmQ0C47qxAMN3zBO8sBuFFe5PdJ/cHIELKoOZxE5ymVEofDueS8OxBswzDsQUpHUet1XpIeCL9YWV3NvA6izkliEXUMtOAjq9SJ22PyyG328o7wv4U2bbdKOZWQopnOKuoL56oJMpMYqRh1gG60E8SARKu7L82JN84tLXkwtAYXp7b85TpKHtENmZYZX67H4eVlvp0oESxHg
+TfcUN4+sWTvwPJRQ7DmphYa/KlhW9EZJBewntLBgv6G42+xnC5UwYVkrnHsZEx+EYuRctLsn4xwHUY83ZLnbpTjV5jGvt1r/XVqKVRKL5WXwYGkPQ7J7HTy6PI6Wyf5vg0e4YTOQq7C95e3oubm32J0M+TcmVYg9L0U9uqWX/HsqlDvgGjAmzgPSzCykjdghk/pGS06LCYDe5R4m0ia9Q+EFdgD6Cpxpup5jyZRTCFv25cSAKsa5S6L59unEvbBMb5VJJ6eH7NS7rJ7xec3TJ/4OlUZWv8ZDqj81VJeYyEZiRkUQqHLaaRRsAeA0Jzozz/TdGK2jP7OUGdWvQNw7pL1elfFMVAIRMF1JSiaCv/E1NYhnMEWnHKg7i//aHE00MPgPtxrj+aDIVvAAjAgwHUEPl80WMKrUaI6y5lQmYzXb9tLgBlMSTRmRexb1h7LhmDqoD5WrNS9MMw90F2deRHRRmG/Qttgf/3zko58saVqnnelu5x0Vrmra+KSzZQ0t
 boat-time-latest 1
-sequence 2
-version 2028
-date 2026-12-29
-base https://github.com/matherquentin-gif/boat-time-files/releases/download/files-2
-index e274782cbf7fac7b29395725eb26d051194afe97a89471085f9768cd09677a7e 411946 208000 index-e274782cbf7fac7b29395725.bin
+sequence 3
+version 2037
+date 2026-12-30
+base https://github.com/matherquentin-gif/boat-time-files/releases/download/files-3
+index 646be7806325bf6aa101a4c26c9aceaaef8000b7fafdc2309dc34fcf2e2fd2b4 413607 208800 index-646be7806325bf6aa101a4c2.bin
 launcher-version 3
-launcher a4a122f55c0d30635ca18f8faa7008b79af5fd0c9538d0d1f4dd61f6b1356cb9 205312 109920 launcher-a4a122f55c0d30635ca18f8f.bin
+launcher d7469461dda7bdf597c363868bfc5873895518bd5c1a6c8598eebea0d5a6708d 205312 109920 launcher-d7469461dda7bdf597c36386.bin
 home https://raw.githubusercontent.com/matherquentin-gif/boat-time-files/main/latest.txt
-note Main menu: pick your map, place, boat and weather
-note Play with friends by a short code, and see them on the map
-note Rain, storms and wipers
-note Bigger map, out to the islands and the open ocean
-note Medium graphics to start with, change it in Settings
+note Finds the graphics setting that suits your PC by itself the first time
+note Fixed a crash that could happen while the game was starting
+note The cutter's cabin no longer flickers on Medium
+note Windows only asks about the firewall when you host
