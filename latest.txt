@@ -1,14 +1,12 @@
-TfcUN4+sWTvwPJRQ7DmphYa/KlhW9EZJBewntLBgv6G42+xnC5UwYVkrnHsZEx+EYuRctLsn4xwHUY83ZLnbpTjV5jGvt1r/XVqKVRKL5WXwYGkPQ7J7HTy6PI6Wyf5vg0e4YTOQq7C95e3oubm32J0M+TcmVYg9L0U9uqWX/HsqlDvgGjAmzgPSzCykjdghk/pGS06LCYDe5R4m0ia9Q+EFdgD6Cpxpup5jyZRTCFv25cSAKsa5S6L59unEvbBMb5VJJ6eH7NS7rJ7xec3TJ/4OlUZWv8ZDqj81VJeYyEZiRkUQqHLaaRRsAeA0Jzozz/TdGK2jP7OUGdWvQNw7pL1elfFMVAIRMF1JSiaCv/E1NYhnMEWnHKg7i//aHE00MPgPtxrj+aDIVvAAjAgwHUEPl80WMKrUaI6y5lQmYzXb9tLgBlMSTRmRexb1h7LhmDqoD5WrNS9MMw90F2deRHRRmG/Qttgf/3zko58saVqnnelu5x0Vrmra+KSzZQ0t
+DuuD4Oo4WkdNnOOGWDWZqpA2IrY7A5prh3onA7nW3bZ82eLhte/oGIXugEvxq/fFUnNLdgYaqgxnl+H7W9y+1oa42kRcqL4dYRdYxjuNazxnjCoJH/NUQGehCAiXmaPAkNPyV85cZnRq3qiUsUH5JQbS4w1d6u94gcFI4owPwfIY4mJ+aDpGOwi/vQteclV93wnfH23nO8K1SyfWXI+11BfIdZ+Wgb5/Zm3FAe7J2MRvP923ZoqBbnjBWPssMF3zHwo03K3ML1jeeW9d0L2B4R4b2ZzSmhIZk/skf1dNnFmJIyxdP/+PNRVJltycZ+PnKoBQIhqM4KeAlXunKbjG9tE3Pt2B0wgnUysjLMtgSLjR+zagU/7p27MTW/6nQdVNjwhqwrAB2xMryKeKWeCDWSC37OzSFPJf4pPSCf+y5p4JuBKq0BSmYugr1WsFVEI8keB9J0YSpbpL3aeIYXvdjcO4tKHKP/eXBNNfQTGQPopeZ/Yr0nUXItTI+2gUc0Yn
 boat-time-latest 1
-sequence 3
-version 2037
+sequence 4
+version 2192
 date 2026-12-30
-base https://github.com/matherquentin-gif/boat-time-files/releases/download/files-3
-index 646be7806325bf6aa101a4c26c9aceaaef8000b7fafdc2309dc34fcf2e2fd2b4 413607 208800 index-646be7806325bf6aa101a4c2.bin
+base https://github.com/matherquentin-gif/boat-time-files/releases/download/files-4
+index a8992d455a83b3f3cf2fa526448c4d65b8f81afa3e222c5fe83536f118cb8cc3 418098 211088 index-a8992d455a83b3f3cf2fa526.bin
 launcher-version 3
-launcher d7469461dda7bdf597c363868bfc5873895518bd5c1a6c8598eebea0d5a6708d 205312 109920 launcher-d7469461dda7bdf597c36386.bin
+launcher 3d2d5d921435a3fd0b6bb42a2a82bf4cba1f82abee67fe2c117bffd9e0f054ee 205312 109920 launcher-3d2d5d921435a3fd0b6bb42a.bin
 home https://raw.githubusercontent.com/matherquentin-gif/boat-time-files/main/latest.txt
-note Finds the graphics setting that suits your PC by itself the first time
-note Fixed a crash that could happen while the game was starting
-note The cutter's cabin no longer flickers on Medium
-note Windows only asks about the firewall when you host
+note Drive the truck and launch boats at the ramps
+note New real Wareham places to visit
