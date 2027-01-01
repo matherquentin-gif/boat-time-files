@@ -1,12 +1,13 @@
-J7zkxniQrjT15oWShzZe/7f7pBli5II7Gx21I0LuRlbGDBXWD+BF5R83uj27o7Yj2MIxhTSsLMoE8hVDTcOgifSf5XZZr69jxwd9dFCf0lVun+YShRUg4zrWu10Z9t9aebFvapE7DBRM/s0dZgI85GOM/0Vk5ePaeN8BLm4ASFVA59SbI43ojN8j4JvRxjyaeknWt+/QisYi3uC6QYkpElBRzbyrGGfFWpy88/335NeYLd/IuzbD4THuVh+NNFdf0uHA1IM63/OGdHEoKiZi7KxvOrkQguO8A28Z9P0+4WXjbff5wrcKliWUE5Cc8B5f8AN7YNQUh8l/yGa3yS2SsmxOdz68+e+JptS6jK4vXN2k86FJwbEzVxYLB+gUXvA9IE5W/WpUi0R8elsjTY0HJsfn8BGOiVZVhMN69xKg83Il12KRkZnmxalxdn2Wv7vwigiMROPp/73iM+O6feqh6dkT/Mi4eCs1pg2aq5nUWn4IY5fYgCNQ+2yV70rDLV9o
+WOXHKDEW4tgifEgjzJh3h9nFkXLCooE4c6o/86NsmUW0rLyNOR1iijY+l1h+561PzfNBqYun/4ArS1gutkamGH6LA1KrHL1USBKuv4pGUEzbl1gNgTrGYCGwOU+vmUmcOg/yWshAP6RrkOKCPjvjV9Ovo3FvTPAfQYKGHmg06IOYuPhdG0XpDCH9V1rlHIgUNJzYiGDhFZkfHwoInjDhV4/v+diDp3UGSa9zZKUqhyvDZC3qOGvFZW3jauSLkIihrtK+/4RPtNu+ZSfGbsi5rgsjacBreFSAPBpQlsIxJtRk4HquwZC6huqb87P2HV7mT2sylIvWwAhUiKNX44H/xWMMAcFDl1qikZ6/t7R7nLJHURc6c77jn/3E//V7jdhL8gbsTdCG5ObFJOC8tjOrvyQV/wq+X0GIaCXJpbScn2fgP6SBYErUwqn0TQQtTPj86Yb9AncK3Ln9TyvFOCJciJrTIM8CT2haRjlN7Ja1sptsrmq07/MWoFz+Ao/KfMYB
 boat-time-latest 1
-sequence 7
-version 2519
+sequence 8
+version 2548
 date 2027-01-01
-base https://github.com/matherquentin-gif/boat-time-files/releases/download/files-7
-index af5b2dd4c663918b6875a064a97e2ba3678d5dcb2a710f43e98e6efbc57ae6d1 461776 231680 index-af5b2dd4c663918b6875a064.bin
+base https://github.com/matherquentin-gif/boat-time-files/releases/download/files-8
+index 7135baad991f7ef85c65f87150c0227ccd9d930fd0b785c2f6dcfc38b1b2229a 464158 232944 index-7135baad991f7ef85c65f871.bin
 launcher-version 4
-launcher 49ea543127ceb83b0c9494f51f2b4867ab94fd5a4567869cb738a66bab4ff222 208384 110960 launcher-49ea543127ceb83b0c9494f5.bin
+launcher 9faa0be20a5c5cac6cfc3ee6d6d8dbc65a10706d151257fbdcf90b3ec3249e13 208384 110944 launcher-9faa0be20a5c5cac6cfc3ee6.bin
 home https://raw.githubusercontent.com/matherquentin-gif/boat-time-files/main/latest.txt
-note New boat: Classic Launch 27
-note DLSS and AMD FSR now really run
+note Join hosted games from a list, tie up and tow
+note Each race boat has its own engine sound
+note Boats you leave keep running, smoother autopilot
